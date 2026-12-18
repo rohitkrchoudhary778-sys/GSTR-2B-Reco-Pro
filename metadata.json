@@ -1,0 +1,6 @@
+{
+  "name": "GST Recon Pro — GSTR-2B vs Books Reconciliation",
+  "description": "Offline-first enterprise GST reconciliation desktop web application for matching Purchase Registers (Books) against GSTR-2B with ITC risk analysis, vendor follow-ups, and statutory MIS reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

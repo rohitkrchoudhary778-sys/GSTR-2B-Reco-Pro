@@ -1,0 +1,31 @@
+{
+  "appId": "com.gstreconpro.offline",
+  "productName": "GST Recon Pro",
+  "copyright": "Copyright © 2026 GST Recon Pro",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "server/**/*",
+    "src/shared/**/*",
+    "server.ts",
+    "electron/**/*",
+    "package.json"
+  ],
+  "win": {
+    "target": ["nsis"],
+    "icon": "electron/icon.svg"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true
+  },
+  "mac": {
+    "target": ["dmg", "zip"],
+    "category": "public.app-category.finance",
+    "icon": "electron/icon.svg"
+  }
+}
